@@ -1,6 +1,6 @@
 # Gesture Recognition for Human-Robot Interaction
 ### UC Berkeley ML/AI Capstone Project
-### Author: Kvishnuraman
+### Author: Karthik T Vishnuraman
 ### Date: March 2026
 
 ---
